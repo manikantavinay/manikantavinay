@@ -12,7 +12,7 @@ Software developer working with **Python, SQL, AI/ML, and data-driven applicatio
 
 ## Tools and technologies
 
-Python · SQL · pandas · NumPy · scikit-learn · Flask · Streamlit · SQLite · Gemini API · Hugging Face · FAISS · Jupyter
+Python · SQL · pandas · NumPy · scikit-learn · TensorFlow · PyTorch · Flask · Streamlit · SQLite · Gemini API · Hugging Face · FAISS · Jupyter
 
 ## Exploring
 
