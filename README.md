@@ -1,6 +1,6 @@
 # Hi, I'm Manikanta Vinay 👋
 
-Software developer working with **Python, SQL, AI/ML, and data-driven applications**. I build practical applications and explore machine learning, data analysis, and generative AI.
+Software developer working with **Python, SQL, AI/ML, Generative AI, Agentic AI, and data-driven applications**. I build practical applications and explore machine learning, data analysis, generative AI, and agentic AI systems.
 
 ## Featured projects
 
@@ -12,7 +12,7 @@ Software developer working with **Python, SQL, AI/ML, and data-driven applicatio
 
 ## Tools and technologies
 
-Python · SQL · pandas · NumPy · scikit-learn · TensorFlow · PyTorch · Flask · Streamlit · SQLite · Gemini API · Hugging Face · FAISS · Jupyter
+Python · SQL · pandas · NumPy · scikit-learn · TensorFlow · PyTorch · Generative AI · Agentic AI · Flask · Streamlit · SQLite · Gemini API · Hugging Face · FAISS · Jupyter
 
 ## Exploring
 
