@@ -6,7 +6,7 @@ Software developer working with **Python, SQL, AI/ML, Generative AI, Agentic AI,
 
 - [Gemini SQL Assistant](https://github.com/manikantavinay/sql_genai) — Streamlit app that turns natural-language questions into SQLite queries using Gemini.
 - [Document RAG Chatbot](https://github.com/manikantavinay/rag-chatbot) — prototype for asking questions about uploaded PDF and text documents using retrieval and embeddings.
-- [California Housing Price Prediction](https://github.com/manikantavinay/california_house) — Flask application serving predictions from a trained scikit-learn model.
+- [California Housing Price Prediction](https://github.com/manikantavinay/california_house) — FastAPI application serving predictions from a trained scikit-learn model.
 - [Audio Emotion Recognition](https://github.com/manikantavinay/audio-emotion-recognition) — Flask and audio-feature extraction prototype using a trained Keras model.
 - [Data Science Projects](https://github.com/manikantavinay/OIBSIP) — notebooks for Iris classification, unemployment analysis, and used-car price prediction.
 
