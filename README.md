@@ -16,7 +16,7 @@ I build practical, data-driven applications and explore machine learning, genera
 
 **Languages:** Python, SQL
 
-**Libraries and frameworks:** pandas, NumPy, scikit-learn, TensorFlow, PyTorch, Flask, Streamlit
+**Libraries and frameworks:** pandas, NumPy, scikit-learn, TensorFlow, PyTorch, Flask, Streamlit, FastAPI 
 
 **AI and data:** Generative AI, Agentic AI, Gemini API, Hugging Face, FAISS, Jupyter, SQLite
 
